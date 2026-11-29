@@ -22,10 +22,10 @@ namespace ah
         
         static constexpr uint8_t PinSCLK = 12;
         static constexpr uint8_t PinMOSI = 11;
-        static constexpr uint8_t PinDC = 7;
+        static constexpr uint8_t PinDC = 6;
 
         static constexpr uint8_t PinCS = 10;
-        static constexpr uint8_t PinRST = 6;
+        static constexpr uint8_t PinRST = 7;
 
         static constexpr uint16_t ScreenWidth = 128;
         static constexpr uint16_t ScreenHeight = 128;
